@@ -24,7 +24,7 @@ permissions:
 
 jobs:
   security-scan:
-    uses: cs14lab/scan-engine/.github/workflows/reusable-scan.yml@v2
+    uses: cs14lab/scan-engine/.github/workflows/reusable-scan.yml@v3
     with:
       job_id: ${{ inputs.job_id }}
       ticket: ${{ inputs.ticket }}
